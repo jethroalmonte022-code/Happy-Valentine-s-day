@@ -1,0 +1,80 @@
+/* General Layout */
+body {
+    background-color: #ff0335;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+}
+
+/* The Card Container */
+.card {
+    background: pink;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 77, 109, 0.2);
+    text-align: center;
+    max-width: 400px;
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 2rem;
+}
+
+/* Heart Animation */
+.heart {
+    font-size: 50px;
+    color: #ff4d6d;
+    animation: beat 0.8s infinite alternate;
+    margin-bottom: 20px;
+}
+
+@keyframes beat {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+/* Button Container */
+.btn-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+}
+
+/* Shared Button Styles */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* The "Yes" Button */
+.yes {
+    background-color: #ff4d6d;
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+}
+
+.yes:hover {
+    transform: scale(1.4);
+    background-color: #ff0033;
+}
+
+/* The "No" Button Trick */
+.no {
+    background-color: #ced4da;
+    color: #495057;
+}
+
+.no:hover {
+    opacity: 0;
+    cursor: not-allowed;
+}

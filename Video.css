@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    padding: 0;
+    background:  #ff0335;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.video-container {
+    background: pink;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(190, 87, 87, 0.1);
+    text-align: center;
+}
+
+.video-container h2 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+video {
+    width: 500px;
+    max-width: 100%;
+    border-radius: 10px;
+    outline: none;
+}
